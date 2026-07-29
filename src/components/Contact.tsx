@@ -1,5 +1,5 @@
 const CONTACTS = [
-  { label: 'Email', value: 'lucas8237014@gmail.com', href: 'mailto:lucas8237014@gmail.com' },
+  { label: 'Email', value: 'lucas.mettetal2@gmail.com', href: 'mailto:lucas.mettetal2@gmail.com' },
   { label: 'LinkedIn', value: 'linkedin.com/in/lucas-mettetal-a079a8388', href: 'https://www.linkedin.com/in/lucas-mettetal-a079a8388' },
   { label: 'GitHub', value: 'github.com/lucasmettetal', href: 'https://github.com/lucasmettetal' },
 ]
@@ -23,7 +23,7 @@ export default function Contact() {
 
         <div className="flex shrink-0 flex-wrap gap-4 self-start">
           <a
-            href="mailto:lucas8237014@gmail.com"
+            href="mailto:lucas.mettetal2@gmail.com"
             className="inline-flex items-center gap-2 rounded-md bg-accent px-6 py-3 text-sm font-semibold text-ink-950 transition-transform hover:-translate-y-0.5 hover:bg-accent-dim"
           >
             Envoyer un email
