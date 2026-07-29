@@ -5,20 +5,21 @@ export default function Hero() {
         <div className="flex-1">
           <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-ink-700 bg-ink-900/60 px-3 py-1 font-mono text-xs text-accent">
             <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-            Disponible pour une alternance — septembre 2026
+            Alternance dès sept. 2026 — 12 mois, extensible jusqu'à Bac+5
           </p>
 
           <h1 className="text-4xl font-extrabold leading-tight tracking-tight text-ink-100 sm:text-5xl lg:text-6xl">
             Lucas Mettetal
           </h1>
           <p className="mt-3 font-mono text-lg text-accent sm:text-xl">
-            Développeur Full-Stack / Python / DevOps
+            Développeur Full-Stack Junior — React · Node.js · Python
           </p>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-ink-300 sm:text-lg">
             En reconversion depuis la restauration, je construis aujourd'hui des applications
-            robustes de bout en bout — du frontend React à l'infrastructure Docker. Certifié
-            Holberton School (RNCP5), admis au Bachelor Informatique d'Epitech (rentrée septembre 2026).
+            robustes de bout en bout — du frontend React à l'infrastructure Docker. Titre RNCP 5
+            (Holberton School) en cours de validation — session octobre 2026, admis au Bachelor
+            Informatique d'Epitech (rentrée septembre 2026).
           </p>
 
           <div className="mt-9 flex flex-wrap gap-4">
@@ -33,6 +34,13 @@ export default function Hero() {
               className="rounded-md border border-ink-600 px-6 py-3 text-sm font-semibold text-ink-100 transition-colors hover:border-accent/50 hover:text-accent"
             >
               Me contacter
+            </a>
+            <a
+              href="/CV_Lucas_Mettetal_2026.pdf"
+              download
+              className="rounded-md border border-ink-600 px-6 py-3 text-sm font-semibold text-ink-100 transition-colors hover:border-accent/50 hover:text-accent"
+            >
+              Télécharger mon CV (PDF)
             </a>
           </div>
         </div>
@@ -53,7 +61,7 @@ export default function Hero() {
               <p className="mt-3 text-ink-400">
                 <span className="text-accent">$</span> cat formation.txt
               </p>
-              <p className="text-ink-100">Holberton School — RNCP5, titre certifié</p>
+              <p className="text-ink-100">Holberton School — RNCP 5 en cours (oct. 2026)</p>
               <p className="text-ink-100">Epitech — Bachelor Bac+3, rentrée sept. 2026</p>
               <p className="mt-3 text-ink-400">
                 <span className="text-accent">$</span> cat securite.txt

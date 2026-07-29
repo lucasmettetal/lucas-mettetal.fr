@@ -113,7 +113,7 @@ export default function Projects() {
 
       <div className="mt-6 card flex flex-col items-start gap-4 p-7 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <p className="font-mono text-xs text-accent">Cybersécurité — TryHackMe</p>
+          <p className="font-mono text-xs text-accent">Sécurité applicative (en complément) — TryHackMe</p>
           <h3 className="mt-2 text-lg font-bold text-ink-100">
             Pratique régulière de challenges sécurité
           </h3>
@@ -123,7 +123,7 @@ export default function Projects() {
           </p>
         </div>
         <a
-          href="https://tryhackme.com"
+          href="https://tryhackme.com/p/lucas.mettetal"
           target="_blank"
           rel="noreferrer"
           className="shrink-0 rounded-md border border-ink-600 px-5 py-2.5 text-sm font-medium text-ink-100 transition-colors hover:border-accent/50 hover:text-accent"

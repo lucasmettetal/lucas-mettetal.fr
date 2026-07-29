@@ -7,7 +7,7 @@ const TIMELINE = [
   {
     year: '2025 — 2026',
     title: 'Holberton School',
-    detail: 'Formation intensive en développement full-stack, certification RNCP niveau 5.',
+    detail: 'Formation intensive en développement full-stack — titre RNCP niveau 5 en cours de validation (session octobre 2026).',
   },
   {
     year: '2026 — 2027',
@@ -17,7 +17,7 @@ const TIMELINE = [
   {
     year: 'Aujourd\'hui',
     title: "Recherche d'alternance",
-    detail: 'À la recherche d\'une alternance en développement / Python / DevOps pour la rentrée 2026.',
+    detail: 'À la recherche d\'une alternance développeur de 12 mois dès septembre 2026 — extensible jusqu\'à Bac+5. Montauban, Toulouse ou télétravail.',
   },
 ]
 
@@ -33,8 +33,9 @@ export default function About() {
         développement logiciel. Cette transition m'a appris la rigueur, la gestion de la
         pression et le travail en équipe — des qualités que j'applique aujourd'hui à
         l'écriture de code et à la conduite de projets techniques. Je cherche une alternance
-        où je peux continuer à monter en compétences sur des sujets full-stack, Python et
-        DevOps.
+        où je peux continuer à monter en compétences sur des sujets full-stack (React, Node.js)
+        et Python — 12 mois pour commencer, avec la possibilité de poursuivre en alternance
+        jusqu'au Bac+5 dans la même entreprise.
       </p>
 
       <div className="mt-14 grid gap-px overflow-hidden rounded-xl border border-ink-700 bg-ink-700 sm:grid-cols-2 lg:grid-cols-4">

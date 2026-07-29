@@ -1,10 +1,11 @@
 import { readFileSync, writeFileSync, rmSync } from 'node:fs'
 import { resolve } from 'node:path'
+import { pathToFileURL } from 'node:url'
 
 const distDir = resolve('dist')
 const ssrDir = resolve('dist-ssr')
 
-const { render } = await import(resolve(ssrDir, 'entry-server.js'))
+const { render } = await import(pathToFileURL(resolve(ssrDir, 'entry-server.js')).href)
 
 const appHtml = render()
 

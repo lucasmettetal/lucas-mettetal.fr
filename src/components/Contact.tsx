@@ -14,17 +14,28 @@ export default function Contact() {
             Discutons de votre besoin en alternance
           </h2>
           <p className="mt-6 text-base leading-relaxed text-ink-300">
-            Disponible pour une alternance en développement, Python ou DevOps à partir de
-            septembre 2026. N'hésitez pas à me contacter, je réponds rapidement.
+            Disponible pour une alternance en développement full-stack, backend ou Python à
+            partir de septembre 2026 — 12 mois, extensible jusqu'à Bac+5, à Montauban, Toulouse
+            ou en télétravail. Rythme : 1 semaine de formation / 3 semaines en entreprise.
+            N'hésitez pas à me contacter, je réponds rapidement.
           </p>
         </div>
 
-        <a
-          href="mailto:lucas8237014@gmail.com"
-          className="inline-flex shrink-0 items-center gap-2 self-start rounded-md bg-accent px-6 py-3 text-sm font-semibold text-ink-950 transition-transform hover:-translate-y-0.5 hover:bg-accent-dim"
-        >
-          Envoyer un email
-        </a>
+        <div className="flex shrink-0 flex-wrap gap-4 self-start">
+          <a
+            href="mailto:lucas8237014@gmail.com"
+            className="inline-flex items-center gap-2 rounded-md bg-accent px-6 py-3 text-sm font-semibold text-ink-950 transition-transform hover:-translate-y-0.5 hover:bg-accent-dim"
+          >
+            Envoyer un email
+          </a>
+          <a
+            href="/CV_Lucas_Mettetal_2026.pdf"
+            download
+            className="inline-flex items-center gap-2 rounded-md border border-ink-600 px-6 py-3 text-sm font-semibold text-ink-100 transition-colors hover:border-accent/50 hover:text-accent"
+          >
+            Mon CV (PDF)
+          </a>
+        </div>
       </div>
 
       <div className="mt-12 grid gap-px overflow-hidden rounded-xl border border-ink-700 bg-ink-700 sm:grid-cols-3">
