@@ -1,19 +1,19 @@
 const CATEGORIES = [
   {
-    title: 'Langages',
-    items: ['Python', 'JavaScript', 'C', 'Bash', 'SQL'],
+    title: 'Systèmes & réseau',
+    items: ['Linux (bases d’administration)', 'Windows', 'Ligne de commande, Bash', 'TCP/IP, adressage IP', 'Câblage et connectique'],
   },
   {
-    title: 'Frontend & Backend',
-    items: ['React', 'Node.js', 'REST APIs', 'Streamlit'],
+    title: 'Conteneurs & automatisation',
+    items: ['Docker', 'Python', 'Tâches planifiées (cron)', 'Git, GitHub Actions'],
   },
   {
-    title: 'Données & Infra',
-    items: ['PostgreSQL', 'SQLite', 'Docker', 'Linux', 'Cron'],
+    title: 'En formation (TSSR)',
+    items: ['Windows Server', 'Active Directory', 'VLAN et routage', 'Virtualisation', 'Supervision'],
   },
   {
-    title: 'IA & Outils',
-    items: ['Ollama / LLM locaux', 'Git', 'Stripe'],
+    title: 'Mon socle de développeur',
+    items: ['React', 'Node.js', 'PostgreSQL, SQL', 'API REST'],
   },
 ]
 
@@ -22,11 +22,10 @@ export default function Skills() {
     <section id="competences" className="section border-t border-ink-800/60">
       <p className="section-label">02 — Compétences</p>
       <h2 className="max-w-2xl text-3xl font-bold tracking-tight text-ink-100 sm:text-4xl">
-        Une stack pensée pour livrer de bout en bout
+        Des bases en place, une formation en cours
       </h2>
       <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-300">
-        Du développement d'interfaces à la mise en production, en passant par le scripting
-        système et l'automatisation.
+        Ce que je pratique déjà sur mes projets, et ce que j'apprends en formation TSSR.
       </p>
 
       <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">

@@ -11,30 +11,37 @@ type Project = {
 const PROJECTS: Project[] = [
   {
     name: 'Rue25.fr',
-    period: 'Projet full-stack',
+    period: 'Projet full-stack — en production',
     description:
-      "Plateforme e-commerce complète : catalogue produits, panier, paiement en ligne et back-office. Architecture React / Node.js / PostgreSQL, conteneurisée avec Docker et intégrant Stripe pour les paiements.",
-    stack: ['React', 'Node.js', 'PostgreSQL', 'Docker', 'Stripe'],
-    repo: 'https://github.com/lucasmettetal/rue25.fr',
+      "Boutique en ligne en production pour une créatrice de vêtements : catalogue, demandes sur mesure, paiement Stripe et back-office. Côté infrastructure : application conteneurisée avec Docker, intégration continue avec GitHub Actions, front servi par Cloudflare et API Node.js / PostgreSQL hébergée sur Railway. Comptes, droits d'accès et sécurisation gérés de bout en bout.",
+    stack: ['Docker', 'GitHub Actions', 'Cloudflare', 'Node.js', 'PostgreSQL', 'React'],
+    repo: 'https://github.com/lucasmettetal/Rue25.fr',
     demo: 'https://rue25.fr',
     featured: true,
   },
   {
-    name: 'alternance-agents',
-    period: 'Outil Python — IA locale',
+    name: 'Softy Pinko — Docker',
+    period: 'Projet Holberton — conteneurs',
     description:
-      "Pipeline d'agents IA en local pour automatiser la recherche d'alternance : analyse d'offres via un LLM local (Ollama / llama3.2), interface Streamlit et intégration d'une API gouvernementale pour la collecte de données.",
-    stack: ['Python', 'Ollama / llama3.2', 'Streamlit', 'API gouv.'],
-    repo: 'https://github.com/lucasmettetal/alternance-agents',
-    featured: true,
+      "Conteneurisation pas à pas d'une application web : front-end, back-end et reverse proxy dans des conteneurs séparés, puis orchestrés avec Docker Compose.",
+    stack: ['Docker', 'Docker Compose', 'Reverse proxy'],
+    repo: 'https://github.com/lucasmettetal/holbertonschool-softy-pinko-docker',
+  },
+  {
+    name: 'Bases réseau',
+    period: 'Projet Holberton — réseau',
+    description:
+      "Fondamentaux réseau : modèle OSI, adresses MAC et IP, TCP et UDP, ports. Scripts Bash pour vérifier qu'une machine répond, lister les adresses IP d'un poste et les ports en écoute.",
+    stack: ['TCP/IP', 'Modèle OSI', 'Bash'],
+    repo: 'https://github.com/lucasmettetal/holbertonschool-network',
   },
   {
     name: 'JobBot',
-    period: 'Bot Python',
+    period: 'Bot Python — tâches planifiées',
     description:
       "Bot de veille automatisée sur le marché de l'emploi, connecté à l'API France Travail. Stocke et déduplique les offres dans SQLite, exécution planifiée via cron.",
     stack: ['Python', 'API France Travail', 'SQLite', 'Cron'],
-    repo: 'https://github.com/lucasmettetal/job-search',
+    repo: 'https://github.com/lucasmettetal/Job-search',
   },
   {
     name: 'Shell Unix',
@@ -51,11 +58,11 @@ export default function Projects() {
     <section id="projets" className="section border-t border-ink-800/60">
       <p className="section-label">03 — Projets</p>
       <h2 className="max-w-2xl text-3xl font-bold tracking-tight text-ink-100 sm:text-4xl">
-        Des projets concrets, du code au déploiement
+        Des projets concrets, du serveur au déploiement
       </h2>
       <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-300">
-        Une sélection de projets personnels illustrant mes compétences en développement
-        full-stack, automatisation Python et systèmes.
+        Une sélection de projets où je touche au système : mise en production, conteneurs,
+        réseau, automatisation et programmation bas niveau.
       </p>
 
       <div className="mt-14 grid gap-6 lg:grid-cols-2">

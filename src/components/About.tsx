@@ -1,23 +1,23 @@
 const TIMELINE = [
   {
-    year: '2024',
-    title: 'Reconversion professionnelle',
-    detail: "Départ du secteur de la restauration pour se former intensivement au développement.",
+    year: '2013 — 2024',
+    title: 'Boulangerie et restauration',
+    detail: 'Onze ans en France, en Suisse et en Belgique : rigueur des procédures, forte cadence et relation client.',
   },
   {
     year: '2025 — 2026',
     title: 'Holberton School',
-    detail: 'Formation intensive en développement full-stack — titre RNCP niveau 5 en cours de validation (session octobre 2026).',
+    detail: 'Formation de développeur web (titre RNCP niveau 5) : Linux, Bash, Docker et mise en production.',
   },
   {
     year: '2026 — 2027',
-    title: 'Bachelor Epitech (à venir)',
-    detail: "Admis en 3e année du Bachelor Informatique (Bac+3), intégration en septembre 2026.",
+    title: 'TSSR — GRETA de Cahors',
+    detail: 'Formation de technicien supérieur systèmes et réseaux, en cours depuis septembre 2026.',
   },
   {
-    year: 'Aujourd\'hui',
-    title: "Recherche d'alternance",
-    detail: 'À la recherche d\'une alternance développeur de 12 mois dès septembre 2026 — extensible jusqu\'à Bac+5. Montauban, Toulouse ou télétravail.',
+    year: '2027',
+    title: 'Stage, puis alternance',
+    detail: "Stage du 8 février au 12 mars et du 30 mars au 23 avril 2027, puis alternance en administration systèmes et réseaux à la rentrée.",
   },
 ]
 
@@ -29,13 +29,12 @@ export default function About() {
         Une reconversion construite pas à pas, avec méthode
       </h2>
       <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-300">
-        Après plusieurs années en restauration, j'ai choisi de me réorienter vers le
-        développement logiciel. Cette transition m'a appris la rigueur, la gestion de la
-        pression et le travail en équipe — des qualités que j'applique aujourd'hui à
-        l'écriture de code et à la conduite de projets techniques. Je cherche une alternance
-        où je peux continuer à monter en compétences sur des sujets full-stack (React, Node.js)
-        et Python — 12 mois pour commencer, avec la possibilité de poursuivre en alternance
-        jusqu'au Bac+5 dans la même entreprise.
+        Onze ans en boulangerie et en cuisine m'ont appris à suivre des procédures strictes, à
+        tenir sous pression et à servir le client. Je me suis ensuite formé au développement web
+        à Holberton School, où j'ai découvert Linux, Docker et la mise en production.
+        Aujourd'hui, je m'oriente vers les systèmes, les réseaux et l'infrastructure : mon socle
+        de développeur me sert pour automatiser. Je cherche une équipe auprès de qui apprendre le
+        métier sur le terrain.
       </p>
 
       <div className="mt-14 grid gap-px overflow-hidden rounded-xl border border-ink-700 bg-ink-700 sm:grid-cols-2 lg:grid-cols-4">

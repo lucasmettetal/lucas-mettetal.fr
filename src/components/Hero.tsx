@@ -1,3 +1,5 @@
+import { CV_DOWNLOAD_NAME, CV_PATH } from '../cv'
+
 export default function Hero() {
   return (
     <section id="top" className="relative">
@@ -5,21 +7,21 @@ export default function Hero() {
         <div className="flex-1">
           <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-ink-700 bg-ink-900/60 px-3 py-1 font-mono text-xs text-accent">
             <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-            Alternance dès sept. 2026 — 12 mois, extensible jusqu'à Bac+5
+            Stage fév.–avr. 2027 · Alternance rentrée 2027
           </p>
 
           <h1 className="text-4xl font-extrabold leading-tight tracking-tight text-ink-100 sm:text-5xl lg:text-6xl">
             Lucas Mettetal
           </h1>
           <p className="mt-3 font-mono text-lg text-accent sm:text-xl">
-            Développeur Full-Stack Junior — React · Node.js · Python
+            Technicien systèmes et réseaux en formation (TSSR)
           </p>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-ink-300 sm:text-lg">
-            En reconversion depuis la restauration, je construis aujourd'hui des applications
-            robustes de bout en bout — du frontend React à l'infrastructure Docker. Titre RNCP 5
-            (Holberton School) en cours de validation — session octobre 2026, admis au Bachelor
-            Informatique d'Epitech (rentrée septembre 2026).
+            En formation TSSR au GRETA de Cahors depuis septembre 2026, après une formation de
+            développeur web à Holberton School. Je cherche un stage en systèmes et réseaux du
+            8 février au 12 mars et du 30 mars au 23 avril 2027, puis une alternance en
+            administration systèmes et réseaux à la rentrée 2027.
           </p>
 
           <div className="mt-9 flex flex-wrap gap-4">
@@ -36,8 +38,8 @@ export default function Hero() {
               Me contacter
             </a>
             <a
-              href="/CV_Lucas_Mettetal_2026.pdf"
-              download
+              href={CV_PATH}
+              download={CV_DOWNLOAD_NAME}
               className="rounded-md border border-ink-600 px-6 py-3 text-sm font-semibold text-ink-100 transition-colors hover:border-accent/50 hover:text-accent"
             >
               Télécharger mon CV (PDF)
@@ -51,24 +53,23 @@ export default function Hero() {
               <span className="h-2.5 w-2.5 rounded-full bg-red-400/70" />
               <span className="h-2.5 w-2.5 rounded-full bg-yellow-400/70" />
               <span className="h-2.5 w-2.5 rounded-full bg-green-400/70" />
-              <span className="ml-2 font-mono text-xs text-ink-400">~/lucas — zsh</span>
+              <span className="ml-2 font-mono text-xs text-ink-400">~/lucas — bash</span>
             </div>
             <div className="space-y-2 px-5 py-5 font-mono text-sm leading-relaxed">
               <p className="text-ink-400">
                 <span className="text-accent">$</span> whoami
               </p>
-              <p className="text-ink-100">lucas_mettetal — dev en alternance</p>
+              <p className="text-ink-100">lucas_mettetal — technicien systèmes et réseaux en formation</p>
               <p className="mt-3 text-ink-400">
                 <span className="text-accent">$</span> cat formation.txt
               </p>
-              <p className="text-ink-100">Holberton School — RNCP 5 en cours (oct. 2026)</p>
-              <p className="text-ink-100">Epitech — Bachelor Bac+3, rentrée sept. 2026</p>
+              <p className="text-ink-100">GRETA Cahors — TSSR, depuis sept. 2026</p>
+              <p className="text-ink-100">Holberton School — développeur web (RNCP 5)</p>
               <p className="mt-3 text-ink-400">
-                <span className="text-accent">$</span> cat securite.txt
+                <span className="text-accent">$</span> cat recherche.txt
               </p>
-              <p className="text-ink-100">
-                TryHackMe — pratique régulière (Linux, web, réseau)
-              </p>
+              <p className="text-ink-100">stage : 08/02 → 12/03 et 30/03 → 23/04/2027</p>
+              <p className="text-ink-100">alternance : rentrée 2027</p>
               <p className="mt-3 flex items-center gap-1 text-ink-400">
                 <span className="text-accent">$</span>
                 <span className="inline-block h-4 w-2 animate-pulse bg-accent/80" />

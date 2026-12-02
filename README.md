@@ -1,7 +1,8 @@
 # lucas-mettetal.fr
 
-Portfolio one-page — Lucas Mettetal, développeur en recherche d'alternance
-(Full-Stack / Python / DevOps).
+Portfolio one-page — Lucas Mettetal, technicien systèmes et réseaux en formation
+(TSSR), en recherche d'un stage (février–avril 2027) puis d'une alternance à la
+rentrée 2027.
 
 Stack : Vite, React, TypeScript, Tailwind CSS. Site 100% statique, aucun
 backend requis.
